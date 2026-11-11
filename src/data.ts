@@ -17,6 +17,7 @@ export const projects: Project[] = [
     key: 'browser4agent',
     name: 'browser4agent',
     repo: 'https://github.com/mantou132/browser4agent',
+    site: { label: 'browser4agent.xianqiao.wang', href: 'https://browser4agent.xianqiao.wang' },
   },
   {
     key: 'gem',
