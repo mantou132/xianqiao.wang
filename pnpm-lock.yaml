@@ -12,8 +12,8 @@ importers:
         specifier: ^2.3.2
         version: 2.3.2
       '@mantou/gemkit':
-        specifier: ^0.2.1
-        version: 0.2.1(@rsbuild/core@2.3.2)(@rspack/core@2.3.2(@swc/helpers@0.5.24))
+        specifier: ^0.2.5
+        version: 0.2.5(@rsbuild/core@2.3.2)(@rspack/core@2.3.2(@swc/helpers@0.5.24))
     devDependencies:
       '@rsbuild/core':
         specifier: ^2.0.0
@@ -58,14 +58,17 @@ packages:
   '@jridgewell/trace-mapping@0.3.31':
     resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==}
 
-  '@mantou/gem-ssr@0.1.2':
-    resolution: {integrity: sha512-TJeECVq2Xg4/Q6eXZGI4KG3Q8oe7WVyyBfgQcEL7WfxWsLOJ0h/9sPi3ac1IvPkySnQomPDNNEJ+hadofsLZiA==}
+  '@mantou/gem-ssr@0.1.5':
+    resolution: {integrity: sha512-pM8xzEfW6zHdP289V6NbqXo+eQVp7XCxw80rNHRL2hLKMLYxaYdlcpk50H7X2ZKnr2doROU4Rl8/hqZh49KfNg==}
 
   '@mantou/gem@2.3.2':
     resolution: {integrity: sha512-eD7YlHQaSl937xRO9nH8JYymQ68S1eCTutY7Htt60IjdQzTGgDwrPo9fMkyMjWrl5XQZjYr+Fl30e2/nQcvqJw==}
 
-  '@mantou/gemkit@0.2.1':
-    resolution: {integrity: sha512-/OUjN6F5BHGMkoi8iBqJUQe9yEbtrLMnLUY25R7NxXAahGLtDBFicu+alQrZ7EWWHIgtU3CIETjEMbJ1ghmzsg==}
+  '@mantou/gem@2.3.5':
+    resolution: {integrity: sha512-uiV7s/lldhlPJgYlERj8pfzIeo/kyj/ZbG/BR2AdieibmKpWSwsWE513wmeeYxaismmh6U3mBQ1N3hYeDKNsGA==}
+
+  '@mantou/gemkit@0.2.5':
+    resolution: {integrity: sha512-A9aUjUO+dd063RXdEAwAkFb/Uz9ZqzUwpb387Yz/8Cjc5Zf3ZISQ2Sl8//gxNC5n5su+BOGPvBYTsFJUETr9kQ==}
     hasBin: true
     peerDependencies:
       '@rsbuild/core': ^2.0.0
@@ -300,8 +303,8 @@ packages:
     resolution: {integrity: sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==}
     engines: {node: '>=12'}
 
-  swc-plugin-gem@0.2.0-beta:
-    resolution: {integrity: sha512-/nKa+Eo1LFSaQd+FjMl8FsO3sHUKYGk0Db5HH7AtLGv6nU6R14Yq6TjTFZVQGAGHZQma9z0Efsdazj9YKOFmSw==}
+  swc-plugin-gem@0.3.1-beta:
+    resolution: {integrity: sha512-vNAFVWlxVoGNhU28wozgjs/48goplcrxRUYx31VUdq82qQyFE90tugfrA/yZB0y8bYZKfT8ODjW3OV77nAhNSg==}
 
   tslib@2.9.1:
     resolution: {integrity: sha512-a4Ux9VKuIMHsOS7ENbEq6hK2ZGYIT27Rtl0E4eD9KqwxhKiQeMZE/9xb3IdYwWaSOyIBQLExhQgXDTYoiCxnWA==}
@@ -314,8 +317,8 @@ packages:
   undici-types@6.21.0:
     resolution: {integrity: sha512-iwDZqg0QAGrg9Rav5H4n0M64c3mkR59cJ6wQp+7C4nI0gsmExaedaYLNO44eT4AtBBwjbTiGPMlt2Md0T9H9JQ==}
 
-  unplugin-gem@0.3.1:
-    resolution: {integrity: sha512-g8VGgq7H5BoOC1qUlW5+Sa2hpSneBGFdLGmp6foBPeYTvNL3mY57ZUWJI70pP1KbQRK3GufbdWCY7/jFzEWtUg==}
+  unplugin-gem@0.3.3:
+    resolution: {integrity: sha512-dA0++1xDtlxPspKJguWjAgAGyG5btObosle3qZfpjC3EMeTJxVHwhpA893NenVHMWagsakqVwCAQgXyW85PbWQ==}
     peerDependencies:
       '@mantou/gem': '>=2.0.0'
       '@rspack/core': '>=0.0.0'
@@ -420,22 +423,24 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  '@mantou/gem-ssr@0.1.2':
+  '@mantou/gem-ssr@0.1.5':
     dependencies:
-      '@mantou/gem': 2.3.2
+      '@mantou/gem': 2.3.5
 
   '@mantou/gem@2.3.2': {}
 
-  '@mantou/gemkit@0.2.1(@rsbuild/core@2.3.2)(@rspack/core@2.3.2(@swc/helpers@0.5.24))':
+  '@mantou/gem@2.3.5': {}
+
+  '@mantou/gemkit@0.2.5(@rsbuild/core@2.3.2)(@rspack/core@2.3.2(@swc/helpers@0.5.24))':
     dependencies:
       '@hono/node-server': 1.19.18(hono@4.13.17)
-      '@mantou/gem': 2.3.2
-      '@mantou/gem-ssr': 0.1.2
+      '@mantou/gem': 2.3.5
+      '@mantou/gem-ssr': 0.1.5
       '@rsbuild/core': 2.3.2
       commander: 14.0.3
       eta: 4.6.0
       hono: 4.13.17
-      unplugin-gem: 0.3.1(@mantou/gem@2.3.2)(@rsbuild/core@2.3.2)(@rspack/core@2.3.2(@swc/helpers@0.5.24))
+      unplugin-gem: 0.3.3(@mantou/gem@2.3.5)(@rsbuild/core@2.3.2)(@rspack/core@2.3.2(@swc/helpers@0.5.24))
     transitivePeerDependencies:
       - '@farmfe/core'
       - '@rspack/core'
@@ -612,7 +617,7 @@ snapshots:
 
   picomatch@4.0.7: {}
 
-  swc-plugin-gem@0.2.0-beta: {}
+  swc-plugin-gem@0.3.1-beta: {}
 
   tslib@2.9.1:
     optional: true
@@ -621,14 +626,14 @@ snapshots:
 
   undici-types@6.21.0: {}
 
-  unplugin-gem@0.3.1(@mantou/gem@2.3.2)(@rsbuild/core@2.3.2)(@rspack/core@2.3.2(@swc/helpers@0.5.24)):
+  unplugin-gem@0.3.3(@mantou/gem@2.3.5)(@rsbuild/core@2.3.2)(@rspack/core@2.3.2(@swc/helpers@0.5.24)):
     dependencies:
       '@swc/core': 1.16.22(@swc/helpers@0.5.24)
       '@swc/helpers': 0.5.24
-      swc-plugin-gem: 0.2.0-beta
+      swc-plugin-gem: 0.3.1-beta
       unplugin: 3.7.0(@rsbuild/core@2.3.2)(@rspack/core@2.3.2(@swc/helpers@0.5.24))
     optionalDependencies:
-      '@mantou/gem': 2.3.2
+      '@mantou/gem': 2.3.5
       '@rspack/core': 2.3.2(@swc/helpers@0.5.24)
     transitivePeerDependencies:
       - '@farmfe/core'
