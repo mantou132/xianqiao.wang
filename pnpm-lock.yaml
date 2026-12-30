@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@mantou/gem':
-        specifier: ^2.3.2
-        version: 2.3.2
+        specifier: ^2.3.5
+        version: 2.3.5
       '@mantou/gemkit':
         specifier: ^0.2.5
         version: 0.2.5(@rsbuild/core@2.3.2)(@rspack/core@2.3.2(@swc/helpers@0.5.24))
@@ -60,9 +60,6 @@ packages:
 
   '@mantou/gem-ssr@0.1.5':
     resolution: {integrity: sha512-pM8xzEfW6zHdP289V6NbqXo+eQVp7XCxw80rNHRL2hLKMLYxaYdlcpk50H7X2ZKnr2doROU4Rl8/hqZh49KfNg==}
-
-  '@mantou/gem@2.3.2':
-    resolution: {integrity: sha512-eD7YlHQaSl937xRO9nH8JYymQ68S1eCTutY7Htt60IjdQzTGgDwrPo9fMkyMjWrl5XQZjYr+Fl30e2/nQcvqJw==}
 
   '@mantou/gem@2.3.5':
     resolution: {integrity: sha512-uiV7s/lldhlPJgYlERj8pfzIeo/kyj/ZbG/BR2AdieibmKpWSwsWE513wmeeYxaismmh6U3mBQ1N3hYeDKNsGA==}
@@ -426,8 +423,6 @@ snapshots:
   '@mantou/gem-ssr@0.1.5':
     dependencies:
       '@mantou/gem': 2.3.5
-
-  '@mantou/gem@2.3.2': {}
 
   '@mantou/gem@2.3.5': {}
 

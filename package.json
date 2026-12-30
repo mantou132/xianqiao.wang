@@ -4,11 +4,11 @@
   "type": "module",
   "scripts": {
     "dev": "rsbuild dev",
-    "build": "rsbuild build",
+    "build": "rsbuild build && node scripts/check-prerender.mjs",
     "start": "gemkit start"
   },
   "dependencies": {
-    "@mantou/gem": "^2.3.2",
+    "@mantou/gem": "^2.3.5",
     "@mantou/gemkit": "^0.2.5"
   },
   "devDependencies": {
